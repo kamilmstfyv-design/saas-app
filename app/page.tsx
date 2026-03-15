@@ -2,12 +2,7 @@ import React from "react";
 import { Button } from "@/components/ui/button";
 
 const Page = () => {
-  return (
-    <div>
-      <h1 className="text-4xl font-bold">Hello World</h1>
-      <Button>Click me</Button>
-    </div>
-  );
+  return <div></div>;
 };
 
 export default Page;
